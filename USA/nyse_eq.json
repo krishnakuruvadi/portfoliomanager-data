@@ -839,8 +839,9 @@
     "leveraged": false
   },
   "US00130H1059": {
-    "status": "Listed",
-    "delisted_date": null,
+    "status": "Delisted",
+    "delisted_date": "02-DEC-2026",
+    "delisted_price": 15.0,
     "listing_date": "26-JUN-1991",
     "symbol": "AES",
     "name": "The AES Corporation",

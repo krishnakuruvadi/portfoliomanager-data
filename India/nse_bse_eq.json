@@ -1969,18 +1969,19 @@
  },
  "INE160F01013": {
   "bse_security_code": "500143",
-  "bse_security_id": "PHCAP",
-  "bse_name": "PH Capital Ltd",
+  "bse_security_id": "ABCAP",
+  "bse_name": "AHB Capital Ltd",
   "status": "Active",
   "face_value": "10.00",
   "industry": "Investment Company",
   "old_bse_security_code": "",
-  "old_bse_security_id": "",
+  "old_bse_security_id": "PHCAP",
   "nse_name": "",
   "listing_date": "",
   "old_nse_symbol": "",
   "nse_symbol": "",
   "mc_code": "FI03",
+  "cap": "",
   "suspension_date": ""
  },
  "INE235A01022": {
@@ -17219,7 +17220,7 @@
   "bse_security_code": "508494",
   "bse_security_id": "WARRENTEA",
   "bse_name": "Warren Tea Ltd",
-  "status": "Active",
+  "status": "Suspended",
   "face_value": "10.00",
   "industry": "Tea & Coffee",
   "old_bse_security_code": "",
@@ -61086,11 +61087,11 @@
   "mc_code": "TO01",
   "suspension_date": ""
  },
- "INE365C01023": {
+ "INE365C01031": {
   "bse_security_code": "531775",
   "bse_security_id": "CISTRO",
   "bse_name": "CISTRO Telelink Ltd",
-  "status": "Suspended",
+  "status": "Active",
   "face_value": "1.00",
   "industry": "Trading & Distributors",
   "old_bse_security_code": "",
@@ -61100,6 +61101,7 @@
   "old_nse_symbol": "",
   "nse_symbol": "",
   "mc_code": "CT08",
+  "cap": "",
   "suspension_date": ""
  },
  "INE600C01015": {
@@ -76220,7 +76222,7 @@
  "INE294G01026": {
   "bse_security_code": "533093",
   "bse_security_id": "ROML",
-  "bse_name": "Raj Oil Mills Ltd",
+  "bse_name": "Raj Consumer Care Ltd",
   "status": "Active",
   "face_value": "10.00",
   "industry": "Edible Oil",
@@ -110893,7 +110895,7 @@
   "bse_security_code": "543625",
   "bse_security_id": "SECURCRED",
   "bse_name": "SecUR Credentials Ltd",
-  "status": "Suspended",
+  "status": "Delisted",
   "industry": "Diversified Commercial Services",
   "old_bse_security_code": "",
   "old_bse_security_id": "",
@@ -123149,7 +123151,7 @@
  "INE111601014": {
   "bse_security_code": "544483",
   "bse_security_id": "ICODEX",
-  "bse_name": "Icodex Publishing Solutions Ltd",
+  "bse_name": "Icodex Ltd",
   "status": "Active",
   "face_value": "10.00",
   "industry": "IT Enabled Services",
@@ -125138,7 +125140,7 @@
  "INF740KA1WV7": {
   "bse_security_code": "544620",
   "bse_security_id": "MSCIADD",
-  "bse_name": "MSCIADD",
+  "bse_name": "DSP MSCI India ETF",
   "status": "Active",
   "face_value": "10.00",
   "industry": "",
@@ -131646,23 +131648,6 @@
   "cap": "",
   "suspension_date": ""
  },
- "INE0B9A20018": {
-  "bse_security_code": "",
-  "bse_security_id": "",
-  "bse_name": "",
-  "status": "",
-  "face_value": "10",
-  "industry": "",
-  "old_bse_security_code": "",
-  "old_bse_security_id": "",
-  "nse_name": "Bonlon Industries Limited-RE",
-  "listing_date": "02-DEC-2026",
-  "old_nse_symbol": "",
-  "nse_symbol": "BONLON-RE",
-  "mc_code": "",
-  "cap": "",
-  "suspension_date": ""
- },
  "INE101P01016": {
   "bse_security_code": "545031",
   "bse_security_id": "CRYSTALCP",
@@ -131744,6 +131729,23 @@
   "listing_date": "01-DEC-2026",
   "old_nse_symbol": "",
   "nse_symbol": "SPECTSTM",
+  "mc_code": "",
+  "cap": "",
+  "suspension_date": ""
+ },
+ "INE0PJD01021": {
+  "bse_security_code": "545033",
+  "bse_security_id": "FOODLINK",
+  "bse_name": "Foodlink F&B Holdings (India) Ltd",
+  "status": "Active",
+  "face_value": "2.00",
+  "industry": "",
+  "old_bse_security_code": "",
+  "old_bse_security_id": "",
+  "nse_name": "Foodlink F&B Holdings (India) Limited",
+  "listing_date": "03-DEC-2026",
+  "old_nse_symbol": "",
+  "nse_symbol": "FOODLINK",
   "mc_code": "",
   "cap": "",
   "suspension_date": ""
