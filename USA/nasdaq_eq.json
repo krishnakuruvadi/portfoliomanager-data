@@ -1220,8 +1220,9 @@
     "leveraged": false
   },
   "US46269C1027": {
-    "status": "Listed",
-    "delisted_date": null,
+    "status": "Delisted",
+    "delisted_date": "16-DEC-2026",
+    "delisted_price": 27.0,
     "listing_date": "29-SEP-2009",
     "symbol": "IRDM",
     "name": "Iridium Communications Inc.",
@@ -1467,6 +1468,20 @@
     "market_cap_type": "Mega-Cap",
     "sector": "Technology",
     "industry": "Software",
+    "etf": false,
+    "etn": false,
+    "leveraged": false
+  },
+  "US31816X1063": {
+    "status": "Listed",
+    "delisted_date": null,
+    "listing_date": "07-AUG-2025",
+    "symbol": "FLY",
+    "name": "Firefly Aerospace Inc.",
+    "cap": "Mid-Cap",
+    "market_cap_type": "Mid-Cap",
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense",
     "etf": false,
     "etn": false,
     "leveraged": false
