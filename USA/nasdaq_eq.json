@@ -1220,8 +1220,9 @@
     "leveraged": false
   },
   "US46269C1027": {
-    "status": "Listed",
-    "delisted_date": null,
+    "status": "Delisted",
+    "delisted_date": "16-DEC-2026",
+    "delisted_price": 27.0,
     "listing_date": "29-SEP-2009",
     "symbol": "IRDM",
     "name": "Iridium Communications Inc.",
