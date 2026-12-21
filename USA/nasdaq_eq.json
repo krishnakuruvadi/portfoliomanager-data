@@ -1471,5 +1471,19 @@
     "etf": false,
     "etn": false,
     "leveraged": false
+  },
+  "US31816X1063": {
+    "status": "Listed",
+    "delisted_date": null,
+    "listing_date": "07-AUG-2025",
+    "symbol": "FLY",
+    "name": "Firefly Aerospace Inc.",
+    "cap": "Mid-Cap",
+    "market_cap_type": "Mid-Cap",
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense",
+    "etf": false,
+    "etn": false,
+    "leveraged": false
   }
 }
