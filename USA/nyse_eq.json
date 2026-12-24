@@ -1398,5 +1398,19 @@
     "etf": false,
     "etn": false,
     "leveraged": false
+  },
+  "US58933Y1055": {
+    "status": "Listed",
+    "delisted_date": null,
+    "listing_date": "02-JAN-1941",
+    "symbol": "MRK",
+    "name": "Merck & Co., Inc.",
+    "cap": "Large-Cap",
+    "market_cap_type": "Large-Cap",
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - General",
+    "etf": false,
+    "etn": false,
+    "leveraged": false
   }
 }

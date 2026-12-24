@@ -1485,5 +1485,19 @@
     "etf": false,
     "etn": false,
     "leveraged": false
+  },
+  "US60770K1079": {
+    "status": "Listed",
+    "delisted_date": null,
+    "listing_date": "07-DEC-2018",
+    "symbol": "MRNA",
+    "name": "Moderna, Inc.",
+    "cap": "Large-Cap",
+    "market_cap_type": "Large-Cap",
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "etf": false,
+    "etn": false,
+    "leveraged": false
   }
 }
