@@ -17,15 +17,19 @@ def check_strings(string1, string2):
         return True
     return False
 
+def in_csv_list(value, csv_list):
+    """True if value exactly matches one of the comma separated entries of csv_list."""
+    return value.strip() != '' and value.strip() in [x.strip() for x in csv_list.split(',')]
+
 def check_matching_symbols(orig_data, new_data):
     for isin, data in orig_data.items():
         if check_strings(data['bse_security_id'], new_data['bse_security_id']):
             return isin, data
-        if new_data['bse_security_id'] != '' and new_data['bse_security_id'] in data['old_bse_security_id']:
+        if in_csv_list(new_data['bse_security_id'], data['old_bse_security_id']):
             return isin, data
         if check_strings(data['nse_symbol'], new_data['nse_symbol']):
             return isin, data
-        if new_data['nse_symbol'] != '' and  new_data['nse_symbol'] in data['old_nse_symbol']:
+        if in_csv_list(new_data['nse_symbol'], data['old_nse_symbol']):
             return isin, data
     return None, None
 

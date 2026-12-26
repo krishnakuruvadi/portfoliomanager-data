@@ -126,7 +126,7 @@ def update_nse(download_dir, delete_downloaded_files, delete_processed_files):
     for k,v in stocks.items():
         if v['nse_symbol'] == v['old_nse_symbol']:
             v['old_nse_symbol'] = ''
-        elif v['nse_symbol'] in v['old_nse_symbol']:
+        elif v['nse_symbol'] != '' and v['nse_symbol'] in [x.strip() for x in v['old_nse_symbol'].split(',')]:
             print(f"needs checking {v['nse_symbol']} {v['old_nse_symbol']}")
         if not 'suspension_date' in v:
             v['suspension_date'] = ''
