@@ -2489,7 +2489,7 @@
   "cap": "Large-Cap",
   "suspension_date": ""
  },
- "INE546A1014": {
+ "INE546A01014": {
   "bse_security_code": "500181",
   "bse_security_id": "HRBTSON-B",
   "bse_name": "Herbertsons Ltd",
@@ -85291,11 +85291,11 @@
   "face_value": "10.00",
   "industry": "Biotechnology",
   "old_bse_security_code": "",
-  "old_bse_security_id": "CAMS",
-  "nse_name": "Computer Age Management Services Limited",
-  "listing_date": "07-MAY-2021",
+  "old_bse_security_id": "",
+  "nse_name": "",
+  "listing_date": "",
   "old_nse_symbol": "",
-  "nse_symbol": "CAMS",
+  "nse_symbol": "",
   "mc_code": "CBT",
   "cap": "Small-Cap",
   "suspension_date": ""
@@ -132350,6 +132350,23 @@
   "listing_date": "",
   "old_nse_symbol": "",
   "nse_symbol": "",
+  "mc_code": "",
+  "cap": "",
+  "suspension_date": ""
+ },
+ "INE596I01020": {
+  "bse_security_code": "543232",
+  "bse_security_id": "CAMS",
+  "bse_name": "Computer Age Management Services Ltd",
+  "status": "Active",
+  "face_value": "2.00",
+  "industry": "",
+  "old_bse_security_code": "",
+  "old_bse_security_id": "",
+  "nse_name": "Computer Age Management Services Limited",
+  "listing_date": "",
+  "old_nse_symbol": "",
+  "nse_symbol": "CAMS",
   "mc_code": "",
   "cap": "",
   "suspension_date": ""
