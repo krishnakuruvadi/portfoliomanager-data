@@ -743,8 +743,9 @@
     "leveraged": false
   },
   "US88636Y7711": {
-    "status": "Listed",
-    "delisted_date": null,
+    "status": "Delisted",
+    "delisted_date": "23-DEC-2026",
+    "delisted_price": 1.76,
     "listing_date": "05-MAY-2026",
     "symbol": "AMKL",
     "name": "Defiance Daily Target 2X Long AMKR ETF",
