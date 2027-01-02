@@ -1,6 +1,7 @@
 import unittest
 import requests
 import sys
+import time
 import os
 
 # Add parent directory to path to import helpers
@@ -369,7 +370,18 @@ class TestAmfiKuveraFundCategoryMapping(unittest.TestCase):
         because the search API also returns sub-categories like 'Hybrid Scheme' for Zerodha's
         lifecycle funds that are not AMFI-registered and thus have no AMFI category mapping.
         """
-        resp = requests.get("https://api.kuvera.in/mf/api/v4/fund_schemes/list.json", timeout=15)
+        url = "https://api.kuvera.in/mf/api/v4/fund_schemes/list.json"
+        resp = None
+        for attempt in range(3):
+            try:
+                resp = requests.get(url, timeout=15)
+            except requests.RequestException:
+                resp = None
+            if resp is not None and resp.status_code < 500:
+                break
+            time.sleep(2 * (attempt + 1))
+        if resp is None or resp.status_code >= 500:
+            self.skipTest("Kuvera fund_schemes API unavailable (5xx/network error)")
         self.assertEqual(resp.status_code, 200)
         data = resp.json()
         sub_categories = set()
