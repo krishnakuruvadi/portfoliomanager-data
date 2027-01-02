@@ -280,7 +280,7 @@ class Kuvera:
             'OLDBRIDGEMUTUALFUND_MF':'Old Bridge Mutual Fund',
             'QUANTUMMUTUALFUND_MF':'Quantum Mutual Fund',
             'L&TMUTUALFUND_MF':'L&T Mutual Fund',
-            'ZERODHAMUTUALFUND_MF':'Zerodha Mutual Fund',
+            'ZERODHAMUTUALFUND_MF':'Zerodha CASE Mutual Fund',
             'ANGELONEMUTUALFUND_MF':'Angel One Mutual Fund',
             'EDELWEISSMUTUALFUNDSIF_MF':'Edelweiss Mutual Fund',
             'SBIMUTUALFUNDSIF_MF':'SBI Mutual Fund',
