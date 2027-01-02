@@ -1,0 +1,12 @@
+{
+    "date_format": "dd/mm/yyyy",
+    "currency": "INR",
+    "weight": "gram",
+    "prices": {
+        "01/01/2027": {
+            "24K": 12384.0,
+            "22K": 11344.0,
+            "digital": 12834.46
+        }
+    }
+}
