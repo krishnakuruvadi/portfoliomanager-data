@@ -140,7 +140,7 @@ class TestGetAmfiKuveraFundHouseMapping(unittest.TestCase):
     def test_fund_house_mapping_count(self):
         """Test that fund house mapping has expected number of entries"""
         mapping = Kuvera.get_amfi_kuvera_fund_house_mapping()
-        self.assertEqual(len(mapping), 63)
+        self.assertEqual(len(mapping), 82)
 
 
 class TestCheckKuveraEntryComplete(unittest.TestCase):
